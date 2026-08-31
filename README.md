@@ -21,7 +21,7 @@
 
 ## ⌁ ABOUT
 
-```
+```js
 const saeed = {
   role: "Creative Frontend Developer",
   focus: ["Motion Design", "Interaction Detail", "Performance"],
@@ -60,9 +60,10 @@ I build web experiences where **motion is intentional, not decorative** — clea
 </td>
 <td valign="top" width="33%">
 
-**Styling / Tools**
+**Styling / Backend / Tools**
 <br/>
 ![Tailwind](https://img.shields.io/badge/Tailwind-38B2AC?style=flat-square&logo=tailwind-css&logoColor=fff)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=000)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=fff)
 ![Figma](https://img.shields.io/badge/Figma-000?style=flat-square&logo=figma&logoColor=fff)
 
@@ -76,10 +77,14 @@ I build web experiences where **motion is intentional, not decorative** — clea
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=SaeedSanadd&show_icons=true&hide_border=true&bg_color=0B0B0F&title_color=A855F7&icon_color=A855F7&text_color=E5E5E5&border_radius=12" width="48%"/>
+<img src="https://github-readme-stats.vercel.app/api?username=SaeedSanadd&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0B0B0F&title_color=A855F7&icon_color=A855F7&text_color=E5E5E5&border_radius=12" width="48%"/>
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SaeedSanadd&layout=compact&hide_border=true&bg_color=0B0B0F&title_color=A855F7&text_color=E5E5E5&border_radius=12" width="30%"/>
 
 <br/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=SaeedSanadd&no-frame=true&no-bg=true&margin-w=15&row=1&column=6&title=Commits,PullRequest,Issue,Star,Repositories,Followers&titleColor=A855F7&rankColor=A855F7&textColor=E5E5E5&bgColor=0B0B0F" width="90%"/>
+
+<br/><br/>
 
 <img src="https://streak-stats.demolab.com?user=SaeedSanadd&hide_border=true&background=0B0B0F&stroke=A855F7&ring=A855F7&fire=A855F7&currStreakLabel=A855F7&sideLabels=E5E5E5&currStreakNum=E5E5E5&sideNums=E5E5E5&dates=6D28D9" width="60%"/>
 
@@ -88,6 +93,8 @@ I build web experiences where **motion is intentional, not decorative** — clea
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=SaeedSanadd&bg_color=0B0B0F&color=A855F7&line=A855F7&point=E5E5E5&area=true&hide_border=true" width="95%"/>
 
 </div>
+
+> Stats update live from GitHub — commit, PR, and issue counts above always reflect the current totals, no manual updating needed.
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" height="2px"/>
 
@@ -108,7 +115,7 @@ Typography-first, violet-accented, custom cursor, scroll-orchestrated sections b
 ### ⚡ Client Work
 Production builds for real clients — component systems, motion-driven landing pages, performance-first delivery.
 <br/>
-`Next.js` `Tailwind` `TypeScript`
+`Next.js` `Tailwind` `TypeScript` `Supabase`
 
 </td>
 </tr>
