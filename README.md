@@ -1,11 +1,10 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SaeedSanadd/SaeedSanadd/main/assets/header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SaeedSanadd/SaeedSanadd/main/assets/header-light.svg">
+  <img src="https://raw.githubusercontent.com/SaeedSanadd/SaeedSanadd/main/assets/header-light.svg" width="100%" alt="Saeed Sanad, Frontend Developer at MRICS, Cairo, Egypt. Open for collaborations. Motion-driven interfaces, design systems, product dashboards and scroll-driven storytelling.">
+</picture>
+
 <div align="center">
-
-# Saeed Sanad
-
-**Frontend Developer at [MRICS](https://mrics.art)** · Cairo, Egypt
-
-I build fast, motion-driven web interfaces with React, Next.js and TypeScript,<br/>
-from design systems and product dashboards to scroll-driven storytelling.
 
 <a href="https://saeedsanad.me"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-D8B468?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iMTAiLz48cGF0aCBkPSJNMiAxMmgyME0xMiAyYTE1LjMgMTUuMyAwIDAgMSA0IDEwIDE1LjMgMTUuMyAwIDAgMS00IDEwIDE1LjMgMTUuMyAwIDAgMS00LTEwIDE1LjMgMTUuMyAwIDAgMSA0LTEweiIvPjwvc3ZnPg%3D%3D"></a>
 <a href="https://www.linkedin.com/in/saeedsanad"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYTIuMDYyIDIuMDYyIDAgMSAxIDAtNC4xMjUgMi4wNjIgMi4wNjIgMCAwIDEgMCA0LjEyNXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2B"></a>
@@ -49,15 +48,20 @@ My personal site: typography-led and motion-driven, with scroll-orchestrated sec
 
 ## Tech stack
 
-<img alt="TypeScript, JavaScript, React, Next.js, Vite, Tailwind CSS, Three.js, Supabase, Firebase, Git, Figma, Vercel" src="https://skillicons.dev/icons?i=ts,js,react,nextjs,vite,tailwind,threejs,supabase,firebase,git,figma,vercel">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SaeedSanadd/SaeedSanadd/main/assets/stack-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SaeedSanadd/SaeedSanadd/main/assets/stack-light.svg">
+  <img src="https://raw.githubusercontent.com/SaeedSanadd/SaeedSanadd/main/assets/stack-light.svg" width="100%" alt="TypeScript, JavaScript, HTML5, CSS, React, Next.js, Vite, Node.js, Tailwind CSS, Bootstrap, shadcn/ui, Radix UI, HeroUI, GSAP, Framer Motion, Lenis, Three.js, React Three Fiber, Zustand, React Hook Form, Zod, Supabase, PostgreSQL, Firebase, NextAuth, Stripe, VS Code, Antigravity, Claude, Claude Code, ChatGPT, Gemini, Git, GitHub, Postman, Figma, Framer, Vercel, npm, pnpm">
+</picture>
 
 - **Languages:** TypeScript, JavaScript, HTML, CSS
-- **Frameworks:** React, Next.js (App Router), Vite
-- **Motion & 3D:** GSAP + ScrollTrigger, Framer Motion, Lenis, React Three Fiber
-- **UI:** Tailwind CSS, shadcn/ui, Radix UI, design tokens
-- **Data & auth:** Supabase, Firebase, NextAuth, Stripe
+- **Frameworks:** React, Next.js (App Router), Vite, Node.js
+- **Motion & 3D:** GSAP + ScrollTrigger, Framer Motion, Lenis, Three.js, React Three Fiber
+- **UI:** Tailwind CSS, shadcn/ui, Radix UI, HeroUI, Bootstrap, design tokens
+- **Data & auth:** Supabase, PostgreSQL, Firebase, NextAuth, Stripe
 - **State & forms:** Zustand, React Hook Form, Zod
-- **Tools:** Git, Figma, Vercel
+- **Tools:** VS Code, Antigravity, Git, GitHub, Postman, Figma, Framer, Vercel, npm, pnpm
+- **AI:** Claude, Claude Code, ChatGPT, Gemini
 
 ## Contact
 
