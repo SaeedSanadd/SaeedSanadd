@@ -1,76 +1,64 @@
 <div align="center">
 
-```
-┌─────────────────────────────────────────────┐
-│  saeed sanad                                 │
-│  creative frontend developer                 │
-│  cairo, eg                                   │
-└─────────────────────────────────────────────┘
-```
+# Saeed Sanad
 
-**building interfaces that feel, not just function.**
+**Frontend Developer at [MRICS](https://mrics.art)** · Cairo, Egypt
 
-`Next.js` · `TypeScript` · `Framer Motion` · `GSAP` · `R3F`
+I build fast, motion-driven web interfaces with React, Next.js and TypeScript,<br/>
+from design systems and product dashboards to scroll-driven storytelling.
 
-[Portfolio](#) · [LinkedIn](https://www.linkedin.com/in/saeedsanad) · [Instagram](https://instagram.com/saeedsanadd) · [Email](mailto:sa3eedsanad16@gmail.com)
+<a href="https://saeedsanad.me"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-D8B468?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iMTAiLz48cGF0aCBkPSJNMiAxMmgyME0xMiAyYTE1LjMgMTUuMyAwIDAgMSA0IDEwIDE1LjMgMTUuMyAwIDAgMS00IDEwIDE1LjMgMTUuMyAwIDAgMS00LTEwIDE1LjMgMTUuMyAwIDAgMSA0LTEweiIvPjwvc3ZnPg%3D%3D"></a>
+<a href="https://www.linkedin.com/in/saeedsanad"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYTIuMDYyIDIuMDYyIDAgMSAxIDAtNC4xMjUgMi4wNjIgMi4wNjIgMCAwIDEgMCA0LjEyNXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2B"></a>
+<a href="mailto:sa3eedsanad16@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
 
 </div>
 
-<br/>
+## About
 
-## 01 · about
+I care about the last 10% of an interface: the easing on a transition, the state of every button, the rhythm of the type, the speed of the first paint. Most of my work sits where motion meets structure: design tokens and component systems, GSAP and ScrollTrigger choreography, and product screens such as contracts, payments and dashboards.
 
-I care about the last 10% — the easing curve, the cursor state, the timing between a hover and a response. Most of what I build sits at the intersection of motion and structure: scroll-driven storytelling, custom cursors, typography-first layouts, interfaces engineered detail by detail rather than assembled from defaults.
+- **Now:** frontend developer at [MRICS](https://mrics.art), building product UI for [Scalezy](https://scalezy.com) and the MRICS website.
+- **Studying:** computer science & engineering.
+- **Based in:** Cairo, Egypt (GMT+2), available worldwide.
 
-Studying CS/Engineering (VLSI, multimedia systems, expert systems) alongside shipping real client work.
+## Selected work
 
-**reference points** — Lusion, Cuberto, Active Theory, Resn
+### [Scalezy](https://scalezy.com) · freelance marketplace for tech talent
 
-<br/>
+Built at MRICS. Product UI across both sides of the marketplace: contracts and printable agreements, milestone funding and payments, offer review, and the client and freelancer dashboards.
 
-## 02 · stack
+`Next.js` `TypeScript` `Supabase` `Stripe` `Tailwind CSS` `Zustand`
 
-| | |
-|---|---|
-| **core** | Next.js, TypeScript, React |
-| **motion** | Framer Motion, GSAP + ScrollTrigger, React Three Fiber |
-| **styling** | Tailwind CSS |
-| **backend** | Supabase |
-| **tools** | Git, Figma |
+### [NovaMart](https://nova-mart-psi.vercel.app) · e-commerce storefront
 
-<br/>
+A complete storefront: catalog with server-side search and filters, cart, wishlist, saved addresses, orders, and checkout by card (Stripe) or cash on delivery. Built with server components and server actions over a REST commerce API, with the session token kept on the server.
 
-## 03 · work
+`Next.js 16` `React 19` `TypeScript` `NextAuth` `Tailwind CSS v4` `shadcn/ui` `GSAP`
 
-**personal portfolio**
-typography-first, violet-accented, custom cursor, scroll-orchestrated sections
-`Next.js` `TypeScript` `Framer Motion` `GSAP` `R3F`
+### [SCMS](https://smart-city-admin-mocha.vercel.app) · smart city admin dashboard
 
-**client work**
-production builds — component systems, motion-driven landing pages, performance-first delivery
-`Next.js` `Tailwind` `TypeScript` `Supabase`
+An operations dashboard for a network of smart waste bins: city and bin maps, reports, technicians, admins and analytics, in Arabic and English. [Source code](https://github.com/SaeedSanadd/SmartCityAdmin).
 
-<br/>
+`React` `Vite` `Firebase` `Leaflet` `Google Maps` `i18next` `HeroUI`
 
-## 04 · activity
+### [saeedsanad.me](https://saeedsanad.me) · portfolio
 
-<div align="center">
+My personal site: typography-led and motion-driven, with scroll-orchestrated sections.
 
-<img src="https://github-readme-stats.vercel.app/api?username=SaeedSanadd&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&hide_title=true&bg_color=00000000&title_color=000000&icon_color=000000&text_color=000000" width="49%"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SaeedSanadd&layout=compact&hide_border=true&hide_title=true&bg_color=00000000&title_color=000000&text_color=000000" width="30%"/>
+`Next.js` `TypeScript` `GSAP` `Lenis` `Framer Motion`
 
-<br/><br/>
+## Tech stack
 
-<img src="https://github-profile-trophy.vercel.app/?username=SaeedSanadd&no-frame=true&no-bg=true&margin-w=15&row=1&column=6&title=Commits,PullRequest,Issue,Star,Repositories,Followers&titleColor=000000&rankColor=000000&textColor=000000" width="90%"/>
+<img alt="TypeScript, JavaScript, React, Next.js, Vite, Tailwind CSS, Three.js, Supabase, Firebase, Git, Figma, Vercel" src="https://skillicons.dev/icons?i=ts,js,react,nextjs,vite,tailwind,threejs,supabase,firebase,git,figma,vercel">
 
-</div>
+- **Languages:** TypeScript, JavaScript, HTML, CSS
+- **Frameworks:** React, Next.js (App Router), Vite
+- **Motion & 3D:** GSAP + ScrollTrigger, Framer Motion, Lenis, React Three Fiber
+- **UI:** Tailwind CSS, shadcn/ui, Radix UI, design tokens
+- **Data & auth:** Supabase, Firebase, NextAuth, Stripe
+- **State & forms:** Zustand, React Hook Form, Zod
+- **Tools:** Git, Figma, Vercel
 
-<br/>
+## Contact
 
----
-
-<div align="center">
-
-*"design is easy — you just stare at the screen until blood forms on your forehead."*
-
-</div>
+Open to collaborations. Email [sa3eedsanad16@gmail.com](mailto:sa3eedsanad16@gmail.com) or message me on [LinkedIn](https://www.linkedin.com/in/saeedsanad).
