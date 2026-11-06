@@ -40,14 +40,21 @@ I care about the last 10% of an interface: the easing on a transition, the state
   <img src="https://raw.githubusercontent.com/SaeedSanadd/SaeedSanadd/main/assets/h3-light.svg" width="100%" alt="03 / Selected work">
 </picture>
 
-<p align="center">
-  <a href="https://scalezy.com"><img src="https://raw.githubusercontent.com/SaeedSanadd/SaeedSanadd/main/assets/work-scalezy.svg" width="49%" alt="Scalezy: freelance marketplace for tech talent, built at MRICS. Next.js, TypeScript, Supabase, Stripe."></a>
-  <a href="https://nova-mart-psi.vercel.app"><img src="https://raw.githubusercontent.com/SaeedSanadd/SaeedSanadd/main/assets/work-novamart.svg" width="49%" alt="NovaMart: e-commerce storefront with cart and checkout. Next.js 16, React 19, NextAuth, Tailwind CSS."></a>
-</p>
-<p align="center">
-  <a href="https://github.com/SaeedSanadd/SmartCityAdmin"><img src="https://raw.githubusercontent.com/SaeedSanadd/SaeedSanadd/main/assets/work-scms.svg" width="49%" alt="SCMS: smart city operations dashboard in Arabic and English, open source. React, Vite, Firebase, Leaflet."></a>
-  <a href="https://saeedsanad.me"><img src="https://raw.githubusercontent.com/SaeedSanadd/SaeedSanadd/main/assets/work-portfolio.svg" width="49%" alt="saeedsanad.me: personal portfolio, motion-driven. Next.js, GSAP, Lenis, Framer Motion."></a>
-</p>
+<a href="https://scalezy.com"><img src="https://raw.githubusercontent.com/SaeedSanadd/SaeedSanadd/main/assets/logo-scalezy.png" width="64" height="64" align="left" alt="Scalezy logo"></a> **[Scalezy](https://scalezy.com)**<br>
+Freelance marketplace for tech talent, built at MRICS.<br>
+`Next.js` `TypeScript` `Supabase` `Stripe`
+
+<a href="https://nova-mart-psi.vercel.app"><img src="https://raw.githubusercontent.com/SaeedSanadd/SaeedSanadd/main/assets/logo-novamart.png" width="64" height="64" align="left" alt="NovaMart logo"></a> **[NovaMart](https://nova-mart-psi.vercel.app)**<br>
+E-commerce storefront with cart, wishlist and checkout.<br>
+`Next.js 16` `React 19` `NextAuth` `Tailwind CSS v4`
+
+<a href="https://smart-city-admin-mocha.vercel.app"><img src="https://raw.githubusercontent.com/SaeedSanadd/SaeedSanadd/main/assets/logo-scms.png" width="64" height="64" align="left" alt="SCMS logo"></a> **[SCMS](https://smart-city-admin-mocha.vercel.app)** · [source code](https://github.com/SaeedSanadd/SmartCityAdmin)<br>
+Smart city operations dashboard in Arabic and English.<br>
+`React` `Vite` `Firebase` `Leaflet`
+
+<a href="https://saeedsanad.me"><img src="https://raw.githubusercontent.com/SaeedSanadd/SaeedSanadd/main/assets/logo-portfolio.png" width="64" height="64" align="left" alt="saeedsanad.me logo"></a> **[saeedsanad.me](https://saeedsanad.me)**<br>
+Personal portfolio, typography-led and motion-driven.<br>
+`Next.js` `GSAP` `Lenis` `Framer Motion`
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SaeedSanadd/SaeedSanadd/main/assets/h4-dark.svg">
