@@ -31,7 +31,7 @@ I care about the last 10% of an interface: the easing on a transition, the state
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SaeedSanadd/SaeedSanadd/main/assets/services-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SaeedSanadd/SaeedSanadd/main/assets/services-light.svg">
-  <img src="https://raw.githubusercontent.com/SaeedSanadd/SaeedSanadd/main/assets/services-light.svg" width="100%" alt="Web design: expressive interfaces built around the brand, with strong typography. Motion and interaction: GSAP and ScrollTrigger choreography that guides attention. Frontend development: fast, accessible builds in Next.js, React and TypeScript. Design systems: tokens and reusable components that keep products consistent.">
+  <img src="https://raw.githubusercontent.com/SaeedSanadd/SaeedSanadd/main/assets/services-light.svg" width="100%" alt="What I do: Web design, expressive interfaces built around the brand and its type (Figma, Framer). Motion &amp; interaction, scroll choreography that guides attention, never noise (GSAP, Framer Motion). Frontend development, fast, accessible builds that hold up in production (Next.js, TypeScript). Design systems, tokens and reusable components that keep products consistent (Tailwind, shadcn/ui).">
 </picture>
 
 <picture>
