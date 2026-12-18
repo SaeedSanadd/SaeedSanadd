@@ -18,7 +18,7 @@
 
 I care about the last 10% of an interface: the easing on a transition, the state of every button, the rhythm of the type, the speed of the first paint. Most of my work sits where motion meets structure: design systems, scroll-driven storytelling and clean, fast product interfaces.
 
-- **Now:** Frontend Developer at [MRICS](https://mrics.art), crafting websites and web apps.
+- **Now:** Software Engineer at [MRICS](https://mrics.art), crafting websites and web apps.
 - **Studying:** Computer Science.
 - **Based in:** Cairo, Egypt (GMT+2), available worldwide.
 
